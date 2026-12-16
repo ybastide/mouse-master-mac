@@ -216,6 +216,7 @@ final class ConflictWatcher {
         "com.logi.cp-dev-mgr": "Logi Options+",
         "com.logitech.manager.daemon": "Logitech Options",
         "com.logitech.LogiOptionsPlus.agent": "Logi Options+",
+        "com.logi.pluginservice": "Logi Plugin Service",
         "com.plentycom.app.SteerMouse": "SteerMouse",
         "com.plentycom.SteerMouse": "SteerMouse",
         "com.nuebling.mac-mouse-fix": "Mac Mouse Fix",

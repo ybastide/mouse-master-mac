@@ -37,5 +37,6 @@ let package = Package(
         .executableTarget(name: "mmctl", dependencies: ["HIDPP", "MouseMasterKit"]),
         .testTarget(name: "HIDPPTests", dependencies: ["HIDPP"]),
         .testTarget(name: "MouseMasterKitTests", dependencies: ["MouseMasterKit"]),
+        .testTarget(name: "AgentCoreTests", dependencies: ["AgentCore"]),
     ]
 )
